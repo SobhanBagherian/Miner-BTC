@@ -1,0 +1,16 @@
+# Sensitive & runtime configuration (generated on first run)
+config.json
+config.json.bak.*
+config.json.tmp.*
+
+# Logs
+miner_stats.log
+*.log
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/

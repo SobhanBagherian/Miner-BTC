@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111a"/>
+      <stop offset="55%" stop-color="#0b1b29"/>
+      <stop offset="100%" stop-color="#07131d"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00bcd4"/>
+      <stop offset="100%" stop-color="#4dd0e1"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00bcd4" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect x="8" y="8" width="1184" height="304" rx="12" fill="none" stroke="#00bcd4" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Left decorative circuit / hash icon -->
+  <g transform="translate(88, 72)">
+    <polygon points="88,0 164,44 164,132 88,176 12,132 12,44" fill="#0b2233" stroke="#00bcd4" stroke-width="2.5"/>
+    <polygon points="88,16 150,52 150,124 88,160 26,124 26,52" fill="none" stroke="#00bcd4" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="88" y="110" text-anchor="middle" font-family="monospace" font-size="68" font-weight="bold" fill="#00bcd4">₿</text>
+    <circle cx="88" cy="0" r="4" fill="#4dd0e1"/>
+    <circle cx="164" cy="44" r="4" fill="#4dd0e1"/>
+    <circle cx="164" cy="132" r="4" fill="#4dd0e1"/>
+    <circle cx="88" cy="176" r="4" fill="#4dd0e1"/>
+    <circle cx="12" cy="132" r="4" fill="#4dd0e1"/>
+    <circle cx="12" cy="44" r="4" fill="#4dd0e1"/>
+  </g>
+
+  <!-- Main Title -->
+  <text x="300" y="128" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="64" font-weight="800" letter-spacing="4" fill="#ffffff">MINER-<tspan fill="url(#cyanGrad)">BTC</tspan></text>
+
+  <!-- Subtitle -->
+  <text x="302" y="172" font-family="monospace" font-size="22" fill="#b2ebf2">OpenCL GPU + Multi-Core CPU Bitcoin Solo Miner</text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(302, 202)" font-family="monospace" font-size="14" font-weight="bold">
+    <rect x="0" y="0" width="142" height="32" rx="6" fill="#0d2a3a" stroke="#00bcd4" stroke-opacity="0.6"/>
+    <text x="71" y="21" text-anchor="middle" fill="#4dd0e1">OPENCL KERNEL</text>
+
+    <rect x="156" y="0" width="146" height="32" rx="6" fill="#0d2a3a" stroke="#00bcd4" stroke-opacity="0.6"/>
+    <text x="229" y="21" text-anchor="middle" fill="#4dd0e1">TELEGRAM REMOTE</text>
+
+    <rect x="316" y="0" width="146" height="32" rx="6" fill="#0d2a3a" stroke="#00bcd4" stroke-opacity="0.6"/>
+    <text x="389" y="21" text-anchor="middle" fill="#4dd0e1">THERMAL GUARD</text>
+
+    <rect x="476" y="0" width="132" height="32" rx="6" fill="#0d2a3a" stroke="#00bcd4" stroke-opacity="0.6"/>
+    <text x="542" y="21" text-anchor="middle" fill="#4dd0e1">CURSES TUI</text>
+  </g>
+
+  <!-- Right subtle corner text -->
+  <text x="1164" y="294" text-anchor="end" font-family="monospace" font-size="13" fill="#00bcd4" fill-opacity="0.65">github.com/SobhanBagherian/Miner-BTC</text>
+</svg>

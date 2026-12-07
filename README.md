@@ -1,23 +1,23 @@
 <div align="center">
 
-  <img src="assets/banner.svg" alt="Miner-BTC Banner" width="100%"/>
+  <img src="assets/banner.png" alt="Miner-BTC Banner" width="100%"/>
 
   <br/>
   <br/>
 
   <p align="center">
-    <a href="https://github.com/SobhanBagherian/Miner-BTC"><img src="https://img.shields.io/static/v1?label=SobhanBagherian&message=Miner-BTC&color=00bcd4&logo=github"/></a>
-    <a href="https://github.com/SobhanBagherian/Miner-BTC"><img src="https://img.shields.io/github/stars/SobhanBagherian/Miner-BTC?style=social"/></a>
-    <a href="https://github.com/SobhanBagherian/Miner-BTC"><img src="https://img.shields.io/github/forks/SobhanBagherian/Miner-BTC?style=social"/></a>
-    <img src="https://img.shields.io/badge/Python-3.10%2B-00bcd4?logo=python&logoColor=black"/>
-    <img src="https://img.shields.io/badge/Mining-GPU%20OpenCL%20%2B%20CPU-00bcd4"/>
-    <img src="https://img.shields.io/badge/Telegram-Remote%20Control-00bcd4?logo=telegram&logoColor=black"/>
-    <img src="https://img.shields.io/badge/license-MIT-00bcd4"/>
+    <a href="https://github.com/SobhanBagherian/Miner-BTC"><img src="assets/badges/repo.png" height="20" alt="SobhanBagherian/Miner-BTC"/></a>
+    <a href="https://github.com/SobhanBagherian/Miner-BTC/stargazers"><img src="https://badgen.net/github/stars/SobhanBagherian/Miner-BTC?icon=github&color=00bcd4" height="20" alt="Stars"/></a>
+    <a href="https://github.com/SobhanBagherian/Miner-BTC/network/members"><img src="https://badgen.net/github/forks/SobhanBagherian/Miner-BTC?icon=github&color=00bcd4" height="20" alt="Forks"/></a>
+    <img src="assets/badges/python.png" height="20" alt="Python 3.10+"/>
+    <img src="assets/badges/mining.png" height="20" alt="Mining GPU OpenCL + CPU"/>
+    <img src="assets/badges/telegram.png" height="20" alt="Telegram Remote Control"/>
+    <img src="assets/badges/license.png" height="20" alt="License MIT"/>
   </p>
 
   <p align="center">
-    <a href="https://github.com/SobhanBagherian"><img src="https://img.shields.io/badge/GitHub-00bcd4?logo=github&logoColor=black"/></a>
-    <a href="mailto:sobhanbagherian01@gmail.com"><img src="https://img.shields.io/badge/Email-00bcd4?logo=gmail&logoColor=black"/></a>
+    <a href="https://github.com/SobhanBagherian"><img src="assets/badges/github.png" height="20" alt="GitHub"/></a>
+    <a href="mailto:sobhanbagherian01@gmail.com"><img src="assets/badges/email.png" height="20" alt="Email"/></a>
   </p>
 
 </div>

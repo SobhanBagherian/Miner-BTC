@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="assets/banner.png" alt="Miner-BTC Banner" width="100%"/>
+  <a href="#-quick-overview"><img src="assets/banner.png" alt="Miner-BTC Banner" width="100%"/></a>
 
   <br/>
   <br/>
@@ -9,10 +9,10 @@
     <a href="https://github.com/SobhanBagherian/Miner-BTC"><img src="assets/badges/repo.png" height="20" alt="SobhanBagherian/Miner-BTC"/></a>
     <a href="https://github.com/SobhanBagherian/Miner-BTC/stargazers"><img src="https://badgen.net/github/stars/SobhanBagherian/Miner-BTC?icon=github&color=00bcd4" height="20" alt="Stars"/></a>
     <a href="https://github.com/SobhanBagherian/Miner-BTC/network/members"><img src="https://badgen.net/github/forks/SobhanBagherian/Miner-BTC?icon=github&color=00bcd4" height="20" alt="Forks"/></a>
-    <img src="assets/badges/python.png" height="20" alt="Python 3.10+"/>
-    <img src="assets/badges/mining.png" height="20" alt="Mining GPU OpenCL + CPU"/>
-    <img src="assets/badges/telegram.png" height="20" alt="Telegram Remote Control"/>
-    <img src="assets/badges/license.png" height="20" alt="License MIT"/>
+    <a href="https://www.python.org/"><img src="assets/badges/python.png" height="20" alt="Python 3.10+"/></a>
+    <a href="#-features"><img src="assets/badges/mining.png" height="20" alt="Mining GPU OpenCL + CPU"/></a>
+    <a href="#robot-telegram-bot-setup-optional"><img src="assets/badges/telegram.png" height="20" alt="Telegram Remote Control"/></a>
+    <a href="LICENSE"><img src="assets/badges/license.png" height="20" alt="License MIT"/></a>
   </p>
 
   <p align="center">
